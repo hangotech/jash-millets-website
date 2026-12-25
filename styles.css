@@ -257,7 +257,7 @@ section { padding: 5.5rem 5vw; }
 .footer__tagline { margin-top: .8rem; color: var(--gold-light); }
 .footer__logo { width: 170px; background: var(--white); border-radius: 18px; padding: .5rem; }
 .footer h4 { font-family: var(--serif); color: var(--gold-light); margin-bottom: 1rem; font-size: 1.1rem; }
-.footer a, .footer p { display: block; font-size: .92rem; opacity: .85; margin-bottom: .45rem; }
+.footer a, .footer p { display: block; overflow-wrap: anywhere; font-size: .92rem; opacity: .85; margin-bottom: .45rem; }
 .footer a:hover { color: var(--gold-light); opacity: 1; }
 .footer__copy { text-align: center; border-top: 1px solid rgba(232, 194, 90, .25); margin-top: 2.5rem; padding-top: 1.2rem; font-size: .82rem; opacity: .7; }
 
